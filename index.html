@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kunstakademiet Online</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="icon" href="./assets/favicon.ico" />
+    <script src="./scripts.js" defer></script>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="header-content">
+          <a href="#hjem">
+            <div class="logo">
+              <img src="./assets/logo.png" alt="Kunstakademiet Online" />
+              <span class="logo-text">Kunstakademiet</span>
+            </div>
+          </a>
+
+          <nav class="nav">
+            <a href="#hjem">Hjem</a>
+            <a href="#om-os">Om os</a>
+            <a href="#kurser">Kurser</a>
+            <a href="#galleri">Galleri</a>
+            <a href="#anmeldelse">Anmeldelser</a>
+            <a href="#kontakt">Kontakt</a>
+            <a href="#kontakt" class="btn btn-primary btn-sm">Tilmeld Nu</a>
+          </nav>
+
+          <!-- Бургер -->
+          <button class="menu-toggle" onclick="MobileMenuOpen(this)">
+            <img src="./assets/menu.png" alt="" />
+          </button>
+        </div>
+      </div>
+
+      <!-- Мобильное меню -->
+      <div class="mobile-nav">
+        <a href="#hjem">Hjem</a>
+        <a href="#om-os">Om os</a>
+        <a href="#kurser">Kurser</a>
+        <a href="#galleri">Galleri</a>
+        <a href="#anmeldelse">Anmeldelser</a>
+        <a href="#kontakt">Kontakt</a>
+        <a href="#start" class="btn btn-primary btn-sm">Tilmeld Nu</a>
+      </div>
+    </header>
+    <!-- Hero Section -->
+    <main>
+      <section id="hjem" class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+          <div class="hero-content">
+            <h1>Udforsk Kunsten at Male</h1>
+            <p>
+              Lær fra erfarne kunstnere i dit eget tempo. Fra akvarelmaleri til
+              oliemaleri - vi guider dig hele vejen.
+            </p>
+            <div class="hero-actions">
+              <button class="btn btn-primary btn-lg">
+                Start din kunstrejse
+                <img src="./assets/right.png" />
+              </button>
+              <button class="btn btn-outline btn-lg">Se vores kurser</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Om os -->
+      <section id="om-os" class="section section-bg-subtle">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Velkommen til Kunsthaven</h2>
+            <p class="section-description">
+              Kunsthaven er Danmarks førende online maleskole, grundlagt i 2020
+              med missionen om at gøre kunstuddannelse tilgængelig for alle. Vi
+              tror på, at alle har en kunstner indeni, der venter på at
+              blomstre.
+            </p>
+            <br />
+            <p class="section-description">
+              Vores erfarne undervisere har over 50 års samlet erfaring inden
+              for forskellige maleteknikker. Vi tilbyder strukturerede kurser,
+              der passer til alle niveauer - fra absolut begynder til avanceret
+              kunstner.
+            </p>
+            <br />
+            <p class="section-description">
+              Med over 5.000 tilfredse elever har vi skabt et levende fællesskab
+              af kunstelskere, der lærer, deler og vokser sammen.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 grid-cols-md-3">
+            <div class="card">
+              <div class="card-icon-wrapper-block">
+                <div class="card-icon-wrapper">
+                  <img src="./assets/art.png" alt="" />
+                </div>
+              </div>
+              <h3 class="card-title">Professionelle undervisere</h3>
+              <p class="card-text">Lær fra erfarne kunstnere.</p>
+            </div>
+
+            <div class="card">
+              <div class="card-icon-wrapper-block">
+                <div class="card-icon-wrapper">
+                  <img src="./assets/laptop.png" alt="" />
+                </div>
+              </div>
+              <h3 class="card-title">Fleksibel læring</h3>
+              <p class="card-text">Lær i dit eget tempo når som helst.</p>
+            </div>
+
+            <div class="card">
+              <div class="card-icon-wrapper-block">
+                <div class="card-icon-wrapper">
+                  <img src="./assets/global.png" alt="" />
+                </div>
+              </div>
+              <h3 class="card-title">For alle niveauer</h3>
+              <p class="card-text">Begyndere og avancerede.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Kurser -->
+      <section id="kurser" class="section section-bg-subtle">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Vores Kurser</h2>
+            <p class="section-description">
+              Vælg det perfekte kursus til dit niveau og interesser
+            </p>
+          </div>
+          <div class="grid grid-cols-1 grid-cols-md-3"></div>
+        </div>
+      </section>
+      <section id="galleri" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Elevernes Værker</h2>
+            <p class="section-description">
+              Se de fantastiske værker skabt af vores elever under deres rejse
+              med os.
+            </p>
+          </div>
+          <div class="cours-cards-container">
+            <div class="course-card">
+              <div class="course-image">
+                <img
+                  src="./assets/gallery-image.jpg"
+                  alt="Akvarel for begyndere"
+                />
+              </div>
+            </div>
+            <div class="course-card">
+              <div class="course-image">
+                <img
+                  src="./assets/hero-image.jpg"
+                  alt="Akvarel for begyndere"
+                />
+              </div>
+            </div>
+
+            <div class="course-card">
+              <div class="course-image">
+                <img
+                  src="./assets/instructor-image.jpg"
+                  alt="Akvarel for begyndere"
+                />
+              </div>
+            </div>
+            <div class="course-card">
+              <div class="course-image">
+                <img
+                  src="./assets/class-image.jpg"
+                  alt="Akvarel for begyndere"
+                />
+              </div>
+            </div>
+            <div class="course-card">
+              <div class="course-image">
+                <img
+                  src="./assets/childrens.webp"
+                  alt="Akvarel for begyndere"
+                />
+              </div>
+            </div>
+            <div class="course-card">
+              <div class="course-image">
+                <img
+                  src="./assets/gallery-image.jpg"
+                  alt="Akvarel for begyndere"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Anmeldelser -->
+      <section id="anmeldelse" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Hvad vores elever siger</h2>
+          </div>
+
+          <div class="grid grid-cols-1 grid-cols-md-3">
+            <div class="testimonial-card">
+              <div class="rating">
+                <img src="./assets/star.png" />
+                <img src="./assets/star.png" />
+                <img src="./assets/star.png" />
+                <img src="./assets/star.png" />
+                <img src="./assets/star.png" />
+              </div>
+              <p class="testimonial-text">
+                "Jeg havde aldrig troet, at jeg kunne male sådan! Kunsthaven har
+                virkelig åbnet en ny verden for mig."
+              </p>
+              <div class="testimonial-author">
+                <p class="testimonial-name">Lise M.</p>
+                <p class="testimonial-course">København</p>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="rating">
+                <img src="./assets/star.png" />
+                <img src="./assets/star.png" />
+                <img src="./assets/star.png" />
+                <img src="./assets/star.png" />
+                <img src="./assets/star.png" />
+              </div>
+              <p class="testimonial-text">
+                "Underviserne er fantastiske, og videokvaliteten er fremragende.
+                Jeg elsker flexibiliteten ved at lære hjemmefra."
+              </p>
+              <div class="testimonial-author">
+                <p class="testimonial-name">Lars Pedersen.</p>
+                <p class="testimonial-course">Aarhus</p>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="rating">
+                <img src="./assets/star.png" />
+                <img src="./assets/star.png" />
+                <img src="./assets/star.png" />
+                <img src="./assets/star.png" />
+                <img src="./assets/star.png" />
+              </div>
+              <p class="testimonial-text">
+                "Efter kun 3 måneder har jeg malet over 20 billeder.
+                Fællesskabet er også utroligt støttende!"
+              </p>
+              <div class="testimonial-author">
+                <p class="testimonial-name">Lise M.</p>
+                <p class="testimonial-course">Odense</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Kontakt -->
+      <section id="kontakt" class="section section-bg-subtle">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Kom i kontakt</h2>
+          </div>
+
+          <div class="contact-grid">
+            <div>
+              <form class="form">
+                <div class="form-group">
+                  <input
+                    class="input"
+                    type="text"
+                    placeholder="Dit navn"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <input
+                    class="input"
+                    type="email"
+                    placeholder="Din email"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <textarea
+                    class="textarea"
+                    placeholder="Din besked"
+                    required
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-lg btn-full">
+                  Send besked
+                </button>
+              </form>
+            </div>
+
+            <div class="contact-info">
+              <div class="contact-info-card">
+                <div class="contact-icon-wrapper">
+                  <img src="./assets/address.png" />
+                </div>
+                <div>
+                  <h3 class="contact-info-title">Adresse</h3>
+                  <p class="contact-info-text">København, Danmark</p>
+                </div>
+              </div>
+              <div class="contact-info-card">
+                <div class="contact-icon-wrapper">
+                  <img src="./assets/phone.png" />
+                </div>
+                <div>
+                  <h3 class="contact-info-title">Telefon</h3>
+                  <p class="contact-info-text">+45 12 34 56 78</p>
+                </div>
+              </div>
+
+              <div class="contact-info-card">
+                <div class="contact-icon-wrapper">
+                  <img src="./assets/mail.png" />
+                </div>
+                <div>
+                  <h3 class="contact-info-title">Email</h3>
+                  <p class="contact-info-text">info@kunstakademiet.dk</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-section">
+            <div class="logo" style="margin-bottom: 1rem">
+              <img src="./assets/logo.png" alt="Kunstakademiet Online" />
+              <span class="logo-text">Kunstakademiet Online</span>
+            </div>
+            <p>Din online platform for at lære kunsten at male.</p>
+          </div>
+
+          <div class="footer-section">
+            <h3>Hurtige Links</h3>
+            <ul class="footer-links">
+              <li><a href="#hjem">Hjem</a></li>
+              <li><a href="#om-os">Om os</a></li>
+              <li><a href="#kurser">Kurser</a></li>
+              <li><a href="#kontakt">Kontakt</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h3>Juridisk</h3>
+            <ul class="footer-links">
+              <li><a href="privacy-policy.html">Privatlivspolitik </a></li>
+              <li> <a href="terms-of-use.html">Brugsvilkår</a></li>
+              <li> <a href="cookies-policy.html">Cookie-politik</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 Kunstakademiet. Alle rettigheder forbeholdes.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

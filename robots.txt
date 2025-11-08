@@ -1,0 +1,14 @@
+# robots.txt for Danish Online Art School
+
+User-agent: *
+Allow: /
+
+# Disallow admin and private areas (if any)
+Disallow: /admin/
+Disallow: /private/
+
+# Sitemap location
+Sitemap: https://Kunstakademiet.com/sitemap.xml
+
+# Crawl-delay (optional, recommended for good practice)
+Crawl-delay: 1
